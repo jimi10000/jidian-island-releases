@@ -1,8 +1,8 @@
 JDISLAND-UPDATE-1
 3AC4DF9576DED494
 JD2027/win-x64/player/7/content-1
-7.7.0
-2683904
-0107EEEFCF1C4C21C51BC76C05D04395349DBCF2BBF4CE6E67D6D55F21EA054B
-科学计算器新增 14 类单位换算。3D 画布可按题目尺寸绘制、修改直线和立体，可设每格尺寸，按毫米、米、升等单位量取。点「送到计算器」查看算式，点「填入算值」把计算结果用作图形尺寸。保留学习中心和模考。请在原电脑、原账户升级，授权、学习包和进度沿用。
-signature=1LzKPb1_A9GLWgWI8rFZQ80pDLJf1pKBvFv0fKTTnSITAy6jkz4-Hq7MKpohUDW--FGiZr3srACTf96P0mtvCg
+7.8.0
+2720256
+25170CBD1443CD31A53D53E1DEBCAB945CF61BA1A6B4203E26A4D85E9E9D7D39
+科学计算器新增直管、流量、流速、坡度和用电量公式。点「去画管道」传入外径、壁厚和管长，画板可看截面并量取容水量等 8 项数据。比例支持百分数、千分数和小数互换。学习进度可接着做，模考可筛选重练。请在原电脑、原账户按 F6 升级，沿用原授权、学习包和进度。
+signature=h6HLnyv2XK6TFtq6kIjG4PnDUdRNHpk5rulguejsmrVOK4i058L5o6Yr681AMOSU7eZ3eylW1mWeHNPTYt1eCw
