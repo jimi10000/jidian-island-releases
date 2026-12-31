@@ -1,8 +1,8 @@
 JDISLAND-UPDATE-1
 3AC4DF9576DED494
 JD2027/win-x64/player/7/content-1
-7.8.0
-2720256
-25170CBD1443CD31A53D53E1DEBCAB945CF61BA1A6B4203E26A4D85E9E9D7D39
-科学计算器新增直管、流量、流速、坡度和用电量公式。点「去画管道」传入外径、壁厚和管长，画板可看截面并量取容水量等 8 项数据。比例支持百分数、千分数和小数互换。学习进度可接着做，模考可筛选重练。请在原电脑、原账户按 F6 升级，沿用原授权、学习包和进度。
-signature=h6HLnyv2XK6TFtq6kIjG4PnDUdRNHpk5rulguejsmrVOK4i058L5o6Yr681AMOSU7eZ3eylW1mWeHNPTYt1eCw
+7.9.0
+2734592
+B407FB63A1CC59F3BAE32D471C14B63B9036DB46EA067A51D2AC8F639E2C380A
+科学计算器可以由坡度反算高差、由三向位移求线长和倾角。点「去画坡线」查看水平距离与升降方向。画板选直线或管段，点「看坡度」再「三向代入」复算。支持百分数、千分数、角度和弧度换算。在原电脑、原账户按 F6 更新，沿用原授权、学习包和进度。
+signature=6kLN9J0RaBoge_KaYRZtEkwF11lpBKWCENFYQZInoEcLEEPoDaisKxCewdPl_Wru1hgwOA6EuLrzTJSiEAq0Dg
