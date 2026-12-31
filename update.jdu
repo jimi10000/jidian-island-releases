@@ -1,8 +1,8 @@
 JDISLAND-UPDATE-1
 3AC4DF9576DED494
 JD2027/win-x64/player/7/content-1
-7.3.0
-2615808
-EDC5B3A853F029F583B2658FD9714B2A8830913AF5719A32A2CBAE79ED6D91FD
-新增两个悬浮挂件。按 Alt+1 打开科学计算器，Alt+2 打开 3D 画布。可并排使用、拖动和收起。支持角度与弧度、分数显示和 20 条计算历史。画好直线、长方体或圆柱后点「量取」，点选图形即可把长度、面积或体积的算式送到计算器。原授权、课程和学习进度保留。
-signature=5SJ-5omiKXJgGHAG6_sQLKrXYkjM0Eq_W72t8RFWmY0wTPJO3hWmQUeGZRwV5xewMMzZlyDbXlYW6ErVr4pBCg
+7.6.0
+2658816
+09E49FD66D7FFCF32C6DF96873BD389BC11E08EC92D26786A4A56862E0006016
+新增学习中心，可按考试日期和可用时间安排课程，统一复习错题，查看薄弱考点，做限时模考并导出近 7 天周报。F1 可查看版本、课程和核验状态。保留科学计算器和 3D 画布。原电脑和原账户直接升级，授权、学习包和进度保留。早期课程包请按 F1 查看换包提示。
+signature=Y9vTwiSriRyQAbIk9Ip12yuer_vrJ8WpCAiVvNGU1sPQ-HeFhT2Wy74jzqbhUqGcsw9AzM9k7W4OQ6KLXqrjCg
