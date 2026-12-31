@@ -1,8 +1,8 @@
 JDISLAND-UPDATE-1
 3AC4DF9576DED494
 JD2027/win-x64/player/7/content-1
-7.2.9
-2554880
-949AE9C8BD28C700803DC30874F63BAF28E23C3B4DE4616CFDE4DB08D9749D57
-新增同一 Windows 系统重复申请检查。已激活的电脑用原账户直接更新，授权、学习包和进度保留。新学员请用新版复制申请。新增带名申请、查教材、按纸书页码跳页和逐段笔记。
-signature=bpYu8VnHgMBtN7Rl__xC65h0kx_9iVpdqk1rgqiutP6D7ThPihvbSZbIZ-TxDy_vRUvhREhWiOAXjW_vBgMtBw
+7.3.0
+2615808
+EDC5B3A853F029F583B2658FD9714B2A8830913AF5719A32A2CBAE79ED6D91FD
+新增两个悬浮挂件。按 Alt+1 打开科学计算器，Alt+2 打开 3D 画布。可并排使用、拖动和收起。支持角度与弧度、分数显示和 20 条计算历史。画好直线、长方体或圆柱后点「量取」，点选图形即可把长度、面积或体积的算式送到计算器。原授权、课程和学习进度保留。
+signature=5SJ-5omiKXJgGHAG6_sQLKrXYkjM0Eq_W72t8RFWmY0wTPJO3hWmQUeGZRwV5xewMMzZlyDbXlYW6ErVr4pBCg
