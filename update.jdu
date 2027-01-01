@@ -1,8 +1,8 @@
 JDISLAND-UPDATE-1
 3AC4DF9576DED494
 JD2027/win-x64/player/7/content-1
-7.17.1
-9496576
-D19BC21649807D81CD78ECF9E841C025848ED6EB6C5927B6F0353C87CF2FBD60
-机电岛7.17.1：逐图修正9条电缆、线夹、拉线及排管解析，同步更新9段讲解音频；Windows更新程序可修正原学习包，无需重新激活。安卓更新新增进度、取消及缓存保存重试。保留原签名、授权与学习记录。
-signature=UUJ3ufeVBhp7mHnVhpDSkN6aPddK-y3kalx3LkAMFRoaWZ0SY5RNob4koRVnnW0lJphJwNEgCaJKHEQAEjwVCg
+7.18.0
+30255104
+246D209FE430C6E16866B6005868A7CEC93C3C8309E3D5CADDDBD0C6BF730476
+新增2025版细部节点补充资料：18个专业主题、386个电子页。按专业、关键词和原书页码查阅；相关课程和识图可打开同主题补充。每页标明2025版与独立来源页码，保留2027教材答题口径。注明本机PDF缺少目录所列后记P373。沿用7.17.1的识图解析及安卓更新可靠性修复。
+signature=6crpb_3RMSZ4lRFqeI44eiyj1HYCMEjr6HIcni4rUOSv3IQ7tIaKZneB3XVweR4i0HB58H1xbEY9qJELSRYqCw
